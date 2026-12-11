@@ -1,0 +1,375 @@
+amarujala_up           OK  https://www.amarujala.com/rss/uttar-pradesh.xml
+amarujala_lucknow      OK  https://www.amarujala.com/rss/lucknow.xml
+news18_up              OK  https://hindi.news18.com/rss/khabar/uttar-pradesh/uttar-pradesh.xml
+tv9_up                 OK  https://www.tv9hindi.com/state/uttar-pradesh/feed
+abp_up                 OK  https://www.abplive.com/news/states/up-uk/feed
+amarujala_varanasi     OK  https://www.amarujala.com/rss/varanasi.xml
+amarujala_gorakhpur    OK  https://www.amarujala.com/rss/gorakhpur.xml
+amarujala_prayagraj    OK  https://www.amarujala.com/rss/allahabad.xml
+amarujala_ayodhya      OK  https://www.amarujala.com/rss/ayodhya.xml
+amarujala_azamgarh     OK  https://www.amarujala.com/rss/azamgarh.xml
+amarujala_meerut       OK  https://www.amarujala.com/rss/meerut.xml
+amarujala_kanpur       OK  https://www.amarujala.com/rss/kanpur.xml
+amarujala_raebareli    OK  https://www.amarujala.com/rss/raebareli.xml
+amarujala_amethi       OK  https://www.amarujala.com/rss/amethi.xml
+amarujala_mainpuri     OK  https://www.amarujala.com/rss/mainpuri.xml
+amarujala_kannauj      OK  https://www.amarujala.com/rss/kannauj.xml
+amarujala_etawah       OK  https://www.amarujala.com/rss/etawah.xml
+amarujala_rampur       OK  https://www.amarujala.com/rss/rampur.xml
+amarujala_moradabad    OK  https://www.amarujala.com/rss/moradabad.xml
+amarujala_saharanpur   OK  https://www.amarujala.com/rss/saharanpur.xml
+amarujala_muzaffarnagar OK  https://www.amarujala.com/rss/muzaffarnagar.xml
+amarujala_sambhal      OK  https://www.amarujala.com/rss/sambhal.xml
+amarujala_jaunpur      OK  https://www.amarujala.com/rss/jaunpur.xml
+amarujala_ghazipur     OK  https://www.amarujala.com/rss/ghazipur.xml
+amarujala_mau          OK  https://www.amarujala.com/rss/mau.xml
+amarujala_ballia       OK  https://www.amarujala.com/rss/ballia.xml
+amarujala_pratapgarh   OK  https://www.amarujala.com/rss/pratapgarh.xml
+amarujala_sultanpur    OK  https://www.amarujala.com/rss/sultanpur.xml
+amarujala_bareilly     OK  https://www.amarujala.com/rss/bareilly.xml
+amarujala_baghpat      OK  https://www.amarujala.com/rss/baghpat.xml
+amarujala_agra         OK  https://www.amarujala.com/rss/agra.xml
+amarujala_aligarh      OK  https://www.amarujala.com/rss/aligarh.xml
+amarujala_jhansi       OK  https://www.amarujala.com/rss/jhansi.xml
+amarujala_gonda        OK  https://www.amarujala.com/rss/gonda.xml
+amarujala_bahraich     OK  https://www.amarujala.com/rss/bahraich.xml
+amarujala_firozabad    OK  https://www.amarujala.com/rss/firozabad.xml
+amarujala_mathura      OK  https://www.amarujala.com/rss/mathura.xml
+amarujala_shahjahanpur OK  https://www.amarujala.com/rss/shahjahanpur.xml
+amarujala_sitapur      OK  https://www.amarujala.com/rss/sitapur.xml
+amarujala_hardoi       OK  https://www.amarujala.com/rss/hardoi.xml
+amarujala_unnao        OK  https://www.amarujala.com/rss/unnao.xml
+amarujala_basti        OK  https://www.amarujala.com/rss/basti.xml
+amarujala_deoria       OK  https://www.amarujala.com/rss/deoria.xml
+amarujala_kushinagar   OK  https://www.amarujala.com/rss/kushinagar.xml
+amarujala_mirzapur     OK  https://www.amarujala.com/rss/mirzapur.xml
+amarujala_ghaziabad    OK  https://www.amarujala.com/rss/ghaziabad.xml
+amarujala_noida        OK  https://www.amarujala.com/rss/noida.xml
+amarujala_bulandshahr  OK  https://www.amarujala.com/rss/bulandshahr.xml
+amarujala_bijnor       OK  https://www.amarujala.com/rss/bijnor.xml
+amarujala_amroha       OK  https://www.amarujala.com/rss/amroha.xml
+amarujala_shamli       OK  https://www.amarujala.com/rss/shamli.xml
+amarujala_budaun       OK  https://www.amarujala.com/rss/budaun.xml
+amarujala_etah         OK  https://www.amarujala.com/rss/etah.xml
+amarujala_farrukhabad  OK  https://www.amarujala.com/rss/farrukhabad.xml
+amarujala_barabanki    OK  https://www.amarujala.com/rss/barabanki.xml
+amarujala_ambedkar_nagar OK  https://www.amarujala.com/rss/ambedkar-nagar.xml
+livehindustan_up       OK  https://api.livehindustan.com/feeds/rss/uttar-pradesh/lucknow/rssfeed.xml
+livehindustan_gorakhpur OK  https://api.livehindustan.com/feeds/rss/uttar-pradesh/gorakhpur/rssfeed.xml
+livehindustan_ayodhya  OK  https://api.livehindustan.com/feeds/rss/uttar-pradesh/ayodhya/rssfeed.xml
+livehindustan_agra     NONE
+livehindustan_bareilly OK  https://api.livehindustan.com/feeds/rss/uttar-pradesh/bareily/rssfeed.xml
+livehindustan_basti    NONE
+news18_lucknow         OK  https://hindi.news18.com/rss/khabar/uttar-pradesh/lucknow.xml
+news18_varanasi        OK  https://hindi.news18.com/rss/khabar/uttar-pradesh/varanasi.xml
+news18_kanpur          OK  https://hindi.news18.com/rss/khabar/uttar-pradesh/kanpur.xml
+news18_meerut          OK  https://hindi.news18.com/rss/khabar/uttar-pradesh/meerut.xml
+news18_agra            OK  https://hindi.news18.com/rss/khabar/uttar-pradesh/agra.xml
+news18_ayodhya         OK  https://hindi.news18.com/rss/khabar/uttar-pradesh/ayodhya.xml
+indiatv_up             OK  https://www.indiatv.in/rssnews/topstory-uttar-pradesh.xml
+aajtak_national        OK  https://www.aajtak.in/rssfeeds/?id=home
+ndtv_india             OK  https://feeds.feedburner.com/ndtvkhabar-latest
+bharatsamachar         OK  https://www.bharatsamachartv.in/feed/
+jagran_up              NONE
+bhaskar_up             NONE
+aajtak_up              NONE
+nbt_up                 NONE
+zee_up                 NONE
+uptak                  NONE
+amarujala_sitemap      NONE
+livehindustan_sitemap  NONE
+news18_sitemap         NONE
+abp_sitemap            NONE
+tv9_sitemap            NONE
+indiatv_sitemap        NONE
+patrika_up             NONE
+republicbharat_up      NONE
+prabhatkhabar_up       NONE
+lallantop              NONE
+jansatta_up            NONE
+etv_up                 NONE
+gn_bhaskar             OK  https://news.google.com/rss/search?q=site%3Abhaskar.com+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_uptak               OK  https://news.google.com/rss/search?q=site%3Auptak.in+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_jagran              OK  https://news.google.com/rss/search?q=site%3Ajagran.com+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_nbt                 OK  https://news.google.com/rss/search?q=site%3Anavbharattimes.indiatimes.com+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_aajtak              OK  https://news.google.com/rss/search?q=site%3Aaajtak.in+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_zee                 NONE
+gn_hindustan           OK  https://news.google.com/rss/search?q=site%3Alivehindustan.com+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_jansatta            OK  https://news.google.com/rss/search?q=site%3Ajansatta.com+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+when%3A2d&hl=hi&gl=IN&ceid=IN:hi
+gn_lallantop           OK  https://news.google.com/rss/search?q=site%3Athelallantop.com+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+OR+%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A5%80+when%3A2d&hl=hi&gl=IN&ceid=IN:hi
+gn_regional            OK  https://news.google.com/rss/search?q=%28site%3Apatrika.com+OR+site%3Aetvbharat.com%29+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_up_politics         OK  https://news.google.com/rss/search?q=%28%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A5%80+OR+%22%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6%22%29+%28%E0%A4%AD%E0%A4%BE%E0%A4%9C%E0%A4%AA%E0%A4%BE+OR+%E0%A4%B8%E0%A4%AA%E0%A4%BE+OR+%E0%A4%AC%E0%A4%B8%E0%A4%AA%E0%A4%BE+OR+%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+OR+%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%AF%E0%A4%95+OR+%E0%A4%B8%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%A6%29+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_up_leaders          OK  https://news.google.com/rss/search?q=%22%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80+%E0%A4%86%E0%A4%A6%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%A8%E0%A4%BE%E0%A4%A5%22+OR+%22%E0%A4%85%E0%A4%96%E0%A4%BF%E0%A4%B2%E0%A5%87%E0%A4%B6+%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5%22+OR+%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80+OR+%22%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%B5+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%A6+%E0%A4%AE%E0%A5%8C%E0%A4%B0%E0%A5%8D%E0%A4%AF%22+OR+%22%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A4%95%22+OR+%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%AD%E0%A4%B0+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_up_leaders_2        OK  https://news.google.com/rss/search?q=%22%E0%A4%A1%E0%A4%BF%E0%A4%82%E0%A4%AA%E0%A4%B2+%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5%22+OR+%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%AA%E0%A4%BE%E0%A4%B2+OR+%22%E0%A4%9C%E0%A4%AF%E0%A4%82%E0%A4%A4+%E0%A4%9A%E0%A5%8C%E0%A4%A7%E0%A4%B0%E0%A5%80%22+OR+%22%E0%A4%B8%E0%A4%82%E0%A4%9C%E0%A4%AF+%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%BE%E0%A4%A6%22+OR+%22%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AA%E0%A4%9F%E0%A5%87%E0%A4%B2%22+OR+%22%E0%A4%9A%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%87%E0%A4%96%E0%A4%B0+%E0%A4%86%E0%A4%9C%E0%A4%BE%E0%A4%A6%22+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_up_figures          OK  https://news.google.com/rss/search?q=%22%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%BE+%E0%A4%AD%E0%A5%88%E0%A4%AF%E0%A4%BE%22+OR+%22%E0%A4%A7%E0%A4%A8%E0%A4%82%E0%A4%9C%E0%A4%AF+%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9%22+OR+%22%E0%A4%AC%E0%A5%83%E0%A4%9C%E0%A5%87%E0%A4%B6+%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9%22+OR+%22%E0%A4%AC%E0%A5%83%E0%A4%9C%E0%A4%AD%E0%A5%82%E0%A4%B7%E0%A4%A3+%E0%A4%B6%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9%22+OR+%22%E0%A4%85%E0%A4%AB%E0%A4%9C%E0%A4%BE%E0%A4%B2+%E0%A4%85%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%80%22+OR+%22%E0%A4%85%E0%A4%AC%E0%A5%8D%E0%A4%AC%E0%A4%BE%E0%A4%B8+%E0%A4%85%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%80%22+when%3A2d&hl=hi&gl=IN&ceid=IN:hi
+gn_up_election         OK  https://news.google.com/rss/search?q=%28%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A5%80+OR+%22%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6%22%29+%28%E0%A4%89%E0%A4%AA%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%BE%E0%A4%B5+OR+%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A4%9F+OR+%22%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%BE%E0%A4%B5+%E0%A4%86%E0%A4%AF%E0%A5%8B%E0%A4%97%22+OR+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B6%E0%A5%80%29+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_q_controversy       OK  https://news.google.com/rss/search?q=%28%E0%A4%B8%E0%A4%AA%E0%A4%BE+OR+%E0%A4%AD%E0%A4%BE%E0%A4%9C%E0%A4%AA%E0%A4%BE+OR+%E0%A4%AC%E0%A4%B8%E0%A4%AA%E0%A4%BE+OR+%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8%29+%28%E0%A4%AA%E0%A4%B2%E0%A4%9F%E0%A4%B5%E0%A4%BE%E0%A4%B0+OR+%E0%A4%A8%E0%A4%BF%E0%A4%B6%E0%A4%BE%E0%A4%A8%E0%A4%BE+OR+%E0%A4%86%E0%A4%B0%E0%A5%8B%E0%A4%AA+OR+%E0%A4%A4%E0%A4%82%E0%A4%9C%29+%28%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A5%80+OR+%22%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6%22+OR+%E0%A4%B2%E0%A4%96%E0%A4%A8%E0%A4%8A%29+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_q_yogi              OK  https://news.google.com/rss/search?q=%22%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80+%E0%A4%86%E0%A4%A6%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%A8%E0%A4%BE%E0%A4%A5%22+OR+%22%E0%A4%B8%E0%A5%80%E0%A4%8F%E0%A4%AE+%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80%22+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_q_akhilesh          OK  https://news.google.com/rss/search?q=%22%E0%A4%85%E0%A4%96%E0%A4%BF%E0%A4%B2%E0%A5%87%E0%A4%B6+%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5%22+OR+%E0%A4%B8%E0%A4%AA%E0%A4%BE+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_q_mayawati          OK  https://news.google.com/rss/search?q=%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80+OR+%E0%A4%AC%E0%A4%B8%E0%A4%AA%E0%A4%BE+OR+%22%E0%A4%86%E0%A4%95%E0%A4%BE%E0%A4%B6+%E0%A4%86%E0%A4%A8%E0%A4%82%E0%A4%A6%22+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_q_cabinet           OK  https://news.google.com/rss/search?q=%28%22%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80+%E0%A4%95%E0%A5%88%E0%A4%AC%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%9F%22+OR+%22%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A5%80+%E0%A4%95%E0%A5%88%E0%A4%AC%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%9F%22+OR+%22%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A5%80+%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%22+OR+%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BE%E0%A4%A6%E0%A5%87%E0%A4%B6%29+when%3A1d&hl=hi&gl=IN&ceid=IN:hi
+gn_q_bahubali          OK  https://news.google.com/rss/search?q=%28%E0%A4%AC%E0%A4%BE%E0%A4%B9%E0%A5%81%E0%A4%AC%E0%A4%B2%E0%A5%80+OR+%E0%A4%AE%E0%A4%BE%E0%A4%AB%E0%A4%BF%E0%A4%AF%E0%A4%BE+OR+%22%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5+%E0%A4%B8%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%A6%22+OR+%22%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5+%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%AF%E0%A4%95%22%29+%28%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A5%80+OR+%22%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6%22%29+when%3A2d&hl=hi&gl=IN&ceid=IN:hi
+gn_q_panchayat         OK  https://news.google.com/rss/search?q=%28%22%E0%A4%AA%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%BE%E0%A4%B5%22+OR+%22%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B7%E0%A4%A6%22+OR+%E0%A4%8F%E0%A4%AE%E0%A4%8F%E0%A4%B2%E0%A4%B8%E0%A5%80+OR+%E0%A4%89%E0%A4%AA%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%BE%E0%A4%B5%29+%28%E0%A4%AF%E0%A5%82%E0%A4%AA%E0%A5%80+OR+%22%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%87%E0%A4%B6%22%29+when%3A2d&hl=hi&gl=IN&ceid=IN:hi
+gn_geo_lucknow         NONE
+
+# probes
+au_raebareli             OK  items=40 newest=2026-12-11T07:06:36Z 
+au_rae_bareli            NO  items=None newest=None HTTP 404
+au_amethi                OK  items=40 newest=2026-12-11T07:10:06Z 
+au_mainpuri              OK  items=40 newest=2026-12-11T06:26:19Z 
+au_kannauj               OK  items=40 newest=2026-12-11T07:27:56Z 
+au_etawah                OK  items=40 newest=2026-12-11T06:30:57Z 
+au_rampur                OK  items=40 newest=2026-12-11T06:36:46Z 
+au_moradabad             OK  items=40 newest=2026-12-11T07:05:40Z 
+au_saharanpur            OK  items=40 newest=2026-12-11T07:27:40Z 
+au_muzaffarnagar         OK  items=40 newest=2026-12-11T06:43:20Z 
+au_sambhal               OK  items=40 newest=2026-12-11T06:51:46Z 
+au_jaunpur               OK  items=40 newest=2026-12-11T07:08:59Z 
+au_ghazipur              OK  items=40 newest=2026-12-11T07:28:45Z 
+au_mau                   OK  items=40 newest=2026-12-11T06:46:46Z 
+au_ballia                OK  items=40 newest=2026-12-11T03:52:57Z 
+au_pratapgarh            OK  items=40 newest=2026-12-10T22:51:44Z 
+au_baghpat               OK  items=40 newest=2026-12-11T06:44:13Z 
+au_bareilly              OK  items=40 newest=2026-12-11T05:11:27Z 
+au_agra                  OK  items=40 newest=2026-12-11T07:15:04Z 
+au_aligarh               OK  items=40 newest=2026-12-11T07:09:58Z 
+au_jhansi                OK  items=40 newest=2026-12-11T06:36:46Z 
+au_sultanpur             OK  items=40 newest=2026-12-11T07:26:44Z 
+au_gonda                 OK  items=40 newest=2026-12-11T06:36:21Z 
+au_bahraich              OK  items=40 newest=2026-12-11T07:12:33Z 
+au_firozabad             OK  items=40 newest=2026-12-11T07:29:16Z 
+au_mathura               OK  items=40 newest=2026-12-11T07:29:08Z 
+au_shahjahanpur          OK  items=40 newest=2026-12-11T07:28:04Z 
+au_sitapur               OK  items=40 newest=2026-12-11T07:19:08Z 
+au_hardoi                OK  items=40 newest=2026-12-10T22:34:08Z 
+au_unnao                 OK  items=40 newest=2026-12-10T20:33:02Z 
+au_basti                 OK  items=40 newest=2026-12-11T07:13:42Z 
+au_deoria                OK  items=40 newest=2026-12-11T07:05:34Z 
+au_kushinagar            OK  items=40 newest=2026-12-10T06:27:09Z 
+au_mirzapur              OK  items=40 newest=2026-12-10T20:29:49Z 
+au_ghaziabad             OK  items=40 newest=2026-12-11T06:54:38Z 
+au_noida                 OK  items=40 newest=2026-12-11T04:24:41Z 
+au_bulandshahr           OK  items=40 newest=2026-12-11T04:45:40Z 
+au_bijnor                OK  items=40 newest=2026-12-11T07:28:19Z 
+au_amroha                OK  items=40 newest=2026-12-11T06:30:39Z 
+au_shamli                OK  items=40 newest=2026-12-11T06:43:20Z 
+au_budaun                OK  items=40 newest=2026-12-11T04:59:20Z 
+au_etah                  OK  items=40 newest=2026-12-11T06:26:19Z 
+au_farrukhabad           OK  items=40 newest=2026-12-11T07:09:23Z 
+au_barabanki             OK  items=40 newest=2026-12-10T20:52:46Z 
+au_ambedkar_nagar        OK  items=40 newest=2026-12-10T22:57:45Z 
+au_breaking              OK  items=11 newest=2026-12-11T04:10:35Z 
+lh_lucknow               OK  items=50 newest=2026-12-11T15:52:14Z 
+lh_varanasi              OK  items=50 newest=2026-12-11T06:58:30Z 
+lh_gorakhpur             OK  items=50 newest=2026-12-10T05:10:41Z 
+lh_prayagraj             OK  items=50 newest=2026-12-11T14:58:53Z 
+lh_ayodhya               OK  items=50 newest=2026-12-11T00:40:05Z 
+lh_kanpur                OK  items=50 newest=2026-12-10T17:33:44Z 
+lh_meerut                OK  items=50 newest=2026-12-11T03:32:16Z 
+lh_agra                  NO  items=None newest=None HTTP 410
+lh_bareily               OK  items=50 newest=2026-12-10T08:08:55Z 
+lh_moradabad             NO  items=None newest=None HTTP 410
+lh_azamgarh              NO  items=None newest=None HTTP 410
+lh_ghazipur              NO  items=None newest=None HTTP 410
+lh_aligarh               NO  items=None newest=None HTTP 410
+lh_basti                 NO  items=None newest=None HTTP 410
+lh_balia                 NO  items=None newest=None HTTP 410
+lh_mirzapur              OK  items=50 newest=2026-12-08T15:10:53Z 
+lh_deoria                NO  items=None newest=None HTTP 410
+lh_kushinagar            NO  items=None newest=None HTTP 410
+lh_barabanki             NO  items=None newest=None HTTP 410
+n18_lucknow              OK  items=200 newest=2026-12-11T15:13:44Z 
+n18_varanasi             OK  items=200 newest=2026-12-11T14:42:22Z 
+n18_gorakhpur            OK  items=200 newest=2026-12-11T10:54:43Z 
+n18_prayagraj            NO  items=None newest=None invalid feed: not a feed: <unknown>:2:0: not well-formed (invalid token)
+n18_kanpur               OK  items=200 newest=2026-12-11T08:33:26Z 
+n18_meerut               OK  items=200 newest=2026-12-11T12:19:43Z 
+n18_agra                 OK  items=200 newest=2026-12-11T12:49:32Z 
+n18_ayodhya              OK  items=200 newest=2026-12-11T16:14:03Z 
+tv9_lucknow              NO  items=None newest=None invalid feed: received an HTML page, not a feed
+zee_upuk_feed            NO  items=None newest=None HTTP 404
+zee_up_rss               NO  items=None newest=None HTTP 404
+zee_upnews               NO  items=None newest=None HTTP 404
+ndtv_khabar_up           NO  items=None newest=None HTTP 403
+ndtv_khabar_latest       OK  items=100 newest=2026-12-11T16:12:29Z 
+indiatv_up               OK  items=67 newest=2026-12-11T15:52:20Z 
+indiatv_top              OK  items=20 newest=2026-12-11T15:52:00Z 
+patrika_lucknow          NO  items=None newest=None HTTP 404
+patrika_up               NO  items=None newest=None HTTP 404
+lallantop_rss            NO  items=None newest=None invalid feed: received an HTML page, not a feed
+uptak_rss                NO  items=None newest=None HTTP 404
+uptak_rssfeeds           NO  items=None newest=None HTTP 404
+aajtak_home              OK  items=144 newest=2026-12-11T16:24:49Z 
+ddnews_hi                NO  items=None newest=None ConnectError: 
+pib_hi                   NO  items=None newest=None HTTP 403
+abp_ganga                OK  items=10 newest=2026-12-11T07:20:29Z 
+bharat_samachar          OK  items=5 newest=2026-12-11T14:48:17Z 
+jansatta_up              NO  items=None newest=None HTTP 403
+gn_geo_up                NO  items=0 newest=None feed has no items
+gn_geo_lucknow           NO  items=0 newest=None feed has no items
+gn_q_controversy         OK  items=49 newest=2026-12-11T15:49:40Z 
+gn_q_mayawati            OK  items=100 newest=2026-12-11T16:06:00Z 
+gn_q_akhilesh            OK  items=100 newest=2026-12-11T16:10:20Z 
+gn_q_yogi                OK  items=100 newest=2026-12-11T16:02:00Z 
+gn_q_bahubali            OK  items=53 newest=2026-12-11T13:43:12Z 
+gn_q_panchayat           OK  items=41 newest=2026-12-11T15:52:14Z 
+gn_q_cabinet             OK  items=48 newest=2026-12-11T15:39:00Z 
+gn_q_en_up_politics      OK  items=100 newest=2026-12-11T15:38:00Z 
+bing_up_politics         OK  items=12 newest=2026-12-11T05:11:00Z 
+bing_akhilesh            OK  items=11 newest=2026-12-11T07:50:00Z 
+bing_yogi                OK  items=12 newest=2026-12-11T07:04:00Z 
+
+# sitemaps
+www.jagran.com                   working=['https://www.jagran.com/all-news-sitemap.xml', 'https://www.jagran.com/news-sitemap.xml']
+   https://www.jagran.com/all-news-sitemap.xml items=2500 up=720 newest=2026-12-11T16:11:33Z err=None followed=None
+      https://www.jagran.com/uttar-pradesh/gorakhpur-city-bjps-gorakhpur-photo-exhibition-development-before-electio | चुनाव से पहले भाजपा का 'तब और अब' वाला दांव: गोरखपुर में तस्वीरों से द
+      https://www.jagran.com/uttar-pradesh/moradabad-city-mayawati-durga-avatar-poster-moradabad-brahmin-slogan-up-e | कचहरी में मायावती का 'दुर्गा अवतार', पोस्टर में लिखा- 'ब्राह्मण शंख बज
+      https://www.jagran.com/uttar-pradesh/lucknow-city-yogi-adityanath-public-trust-dialogue-key-for-up-mlas-404656 | जनविश्वास और जनसंवाद ही जनप्रतिनिधि की असली पूंजी, सदन में मतभेद हों; 
+   https://www.jagran.com/news-sitemap.xml items=1000 up=335 newest=2026-12-11T16:19:18Z err=None followed=None
+      https://www.jagran.com/uttar-pradesh/lucknow-city-upsmf-diploma-results-declared-88-pass-in-xray-mri-40465610. | यूपी में एक्सरे, MRI और सेनीटेशन डिप्लोमा का रिजल्ट जारी; 88 प्रतिशत स
+      https://www.jagran.com/uttar-pradesh/kanpur-city-opd-schedule-dec-12-check-doctors-list-departments-timings-fo | OPD 12 Dec: कानपुर, उन्नाव समेत कई जिलों के अस्पतालों का ओपीडी शेड्यूल
+      https://www.jagran.com/uttar-pradesh/gorakhpur-city-bjps-gorakhpur-photo-exhibition-development-before-electio | चुनाव से पहले भाजपा का 'तब और अब' वाला दांव: गोरखपुर में तस्वीरों से द
+www.bhaskar.com                  working=['https://www.bhaskar.com/sitemaps-v1--sitemap-google-news-index.xml']
+   https://www.bhaskar.com/sitemaps-v1--sitemap-google-news-index.xml items=700 up=449 newest=2026-12-11T21:54:51Z err=None followed=https://www.bhaskar.com/sitemaps-v1--sitemap-google-news-1.xml
+      https://www.bhaskar.com/local/uttar-pradesh/bhadohi/news/dhaskari-bhadohi-panchayat-administrator-manish-yadav | जांच में 1.54 लाख की वित्तीय अनियमितता मिली: धसकरी के प्रशासक मनीष कुम
+      https://www.bhaskar.com/local/uttar-pradesh/bhadohi/news/gyanpur-teacher-rape-accused-father-land-encroachment | सरकारी जमीन पर मकान मिलने के बाद मुकदमा दर्ज: दुष्कर्म के आरोपी शिक्षक
+      https://www.bhaskar.com/local/uttar-pradesh/pratapgarh/patti/news/dhuti-mod-patti-accident-rajnish-injured-med | दो बाइकों की टक्कर में युवक घायल: धूती मोड़ पर हादसे के बाद मेडिकल कॉल
+www.aajtak.in                    working=['https://www.aajtak.in/rssfeeds/news-sitemap.xml']
+   https://www.aajtak.in/rssfeeds/news-sitemap.xml items=1107 up=63 newest=2026-12-11T16:20:05Z err=None followed=None
+      https://www.aajtak.in/uttar-pradesh/story/mathura-dalit-woman-rape-case-religious-preacher-life-imprisonment-c | दलित महिला से रेप के दोषी धर्म प्रचारक को उम्रकैद, कोर्ट बोला- सम्मानि
+      https://www.aajtak.in/uttar-pradesh/story/bareilly-district-hospital-dialysis-unit-electricity-cut-bill-pendin | 40 लाख का बिजली बिल नहीं भरा तो काट दी सप्लाई, बरेली जिला अस्पताल की ड
+      https://www.aajtak.in/uttar-pradesh/story/ghazipur-district-jail-pocso-accused-prisoner-bittan-yadav-death-bod | गाजीपुर जेल में POCSO आरोपी की संदिग्ध मौत, गल्ला गोदाम में फंदे से लट
+navbharattimes.indiatimes.com    working=['https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-48hours.xml', 'https://navbharattimes.indiatimes.com/news-sitemap.xml']
+   https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-48hours.xml items=810 up=113 newest=2026-12-11T16:19:58Z err=None followed=None
+      https://navbharattimes.indiatimes.com/state/uttar-pradesh/bijnor/chandrasheakhar-azad-on-khan-sir-accident-get | चंद्रशेखर आजाद ने खान सर की हॉस्पिटल वाली फोटो शेयर कर कहा, शीघ्र स्वस
+      https://navbharattimes.indiatimes.com/state/uttar-pradesh/azamgarh/police-line-taekwondo-training-30-children- | आजमगढ़ पुलिस लाइन में बदल रही बच्चों की दुनिया, 30 नन्हे खिलाड़ियों ने
+      https://navbharattimes.indiatimes.com/state/uttar-pradesh/lucknow/up-election-2027-live-updates-up-chunav-brea | UP Election 2027 Live Updates: 'मेरे हाथ में नरेंद्र मोदी की जन्मपत्री
+   https://navbharattimes.indiatimes.com/news-sitemap.xml items=59 up=1 newest=2026-12-11T14:53:01Z err=None followed=None
+      https://navbharattimes.indiatimes.com/video/news/cm-yogi-adityanath-says-today-we-are-announcing-the-cm-kamal- | CM Kamal Yojana: यूपी की महिलाओं को योगी सरकार का बड़ा तोहफा, खाते में
+   https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-index.xml items=0 up=0 newest=None err=None followed=https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/2026-December-1.xml
+zeenews.india.com                working=[]
+   https://zeenews.india.com/sitemap.xml items=0 up=0 newest=None err=None followed=None
+   https://zeenews.india.com/sitemaps/news-sitemap.xml items=0 up=0 newest=None err=None followed=None
+   https://zeenews.india.com/sitemaps/sitemaps-index.xml items=0 up=0 newest=None err=None followed=https://zeenews.india.com/sitemaps/sitemap-2026-dec.xml
+   https://zeenews.india.com/hindi/sitemaps/news-sitemap.xml items=0 up=0 newest=None err=None followed=None
+   https://zeenews.india.com/hindi/sitemaps/web-sitemap.xml items=0 up=0 newest=None err=None followed=None
+   https://zeenews.india.com/hindi/sitemaps/video-sitemaps-index.xml items=0 up=0 newest=None err=None followed=https://zeenews.india.com/hindi/sitemaps/2026-sep-mpcg-video-sitemap.xml
+   https://zeenews.india.com/hindi/sitemaps/sitemaps-index.xml items=0 up=0 newest=None err=None followed=https://zeenews.india.com/hindi/sitemaps/bihar-jharkhand-sitemaps-index.xml
+   https://zeenews.india.com/hindi/sitemaps/zee-hindi-webstory-sitemap.xml items=0 up=0 newest=None err=None followed=None
+www.amarujala.com                working=['https://www.amarujala.com/sitemap-news-v1.xml', 'https://www.amarujala.com/sitemap-news.xml']
+   https://www.amarujala.com/sitemap-news-v1.xml items=700 up=138 newest=2026-12-11T16:21:42Z err=None followed=None
+      https://www.amarujala.com/video-shots/uttar-pradesh/agra/video-robbery-of-bank-manager-wife-solved-couple-expr | VIDEO बैंक मैनेजर की पत्नी से लूट का खुलासा, दंपती ने जताया सीएम योगी 
+      https://www.amarujala.com/lucknow/lucknow-amar-ujala-is-organising-a-festival-of-forgotten-sports-tomorrow-wit | लखनऊ अमर उजाला की ओर से भूले-बिसरे खेलों का आयोजन कल, 21 प्रकार के खेल
+      https://www.amarujala.com/live/uttar-pradesh/up-latest-and-breaking-news-today-in-hindi-live-up-ke-taaja-samac | UP News Today Live उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 11 दिसंबर के मु
+   https://www.amarujala.com/sitemap-news.xml items=700 up=138 newest=2026-12-11T16:21:42Z err=None followed=None
+      https://www.amarujala.com/video-shots/uttar-pradesh/agra/video-robbery-of-bank-manager-wife-solved-couple-expr | VIDEO बैंक मैनेजर की पत्नी से लूट का खुलासा, दंपती ने जताया सीएम योगी 
+      https://www.amarujala.com/lucknow/lucknow-amar-ujala-is-organising-a-festival-of-forgotten-sports-tomorrow-wit | लखनऊ अमर उजाला की ओर से भूले-बिसरे खेलों का आयोजन कल, 21 प्रकार के खेल
+      https://www.amarujala.com/live/uttar-pradesh/up-latest-and-breaking-news-today-in-hindi-live-up-ke-taaja-samac | UP News Today Live उत्तर प्रदेश ब्रेकिंग न्यूज़, पढ़ें 11 दिसंबर के मु
+www.livehindustan.com            working=['https://www.livehindustan.com/news-sitemap.xml']
+   https://www.livehindustan.com/news-sitemap.xml items=830 up=113 newest=2026-12-11T16:15:22Z err=None followed=None
+      https://www.livehindustan.com/uttar-pradesh/rahul-gandhi-ate-aloo-tikki-pappu-chaat-wale-stall-he-was-accompan | वृंदावन में राहुल गांधी ने 'पप्पू चाट वाले' की दुकान पर खाई आलू टिक्की
+      https://www.livehindustan.com/uttar-pradesh/yogi-says-kamal-blooming-even-in-front-of-opposition-leaders-sp-up | यूपी विधान परिषद में महिलाओं वाली योजना में 'कमल फूल' पर सपा का हंगामा
+      https://www.livehindustan.com/uttar-pradesh/up-chunav-2027-live-updates-legislative-assembly-winter-session-co | UP News LIVE: बांके बिहारी मंदिर पहुंचे राहुल गांधी, सीएम योगी विधानसभ
+www.patrika.com                  working=['https://www.patrika.com/google-news-sitemap-v1.xml']
+   https://www.patrika.com/google-news-sitemap-v1.xml items=1000 up=19 newest=2026-12-11T16:24:05Z err=None followed=None
+      https://www.patrika.com/lucknow-news/up-politics-akhilesh-yadav-stree-samman-samriddhi-yojana-40000-rupees-vs- | कमल योजना बनाम स्त्री सम्मान योजना: यूपी में महिला सम्मान पर आमने-सामन
+      https://www.patrika.com/balrampur-up-news/balrampur-earthquake-mock-drill-ndrf-university-rescue-operation-211 | Mock Drill: बलरामपुर में भूकंप से यूनिवर्सिटी भवन गिरने की सूचना पर दौ
+      https://www.patrika.com/lucknow-news/bjp-forms-21-member-core-committee-up-assembly-election-2027-21186660 | यूपी चुनाव 2027 के लिए भाजपा ने बनाई 21 सदस्यीय कोर कमेटी: 16 नियमित स
+www.uptak.in                     working=['https://www.uptak.in/rssfeeds/news-sitemap.xml', 'https://www.uptak.in/news-sitemap.xml']
+   https://www.uptak.in/rssfeeds/news-sitemap.xml items=46 up=2 newest=2026-12-11T14:40:05Z err=None followed=None
+      https://www.uptak.in/opinion/story/then-it-was-a-battlefield-today-it-is-a-field-of-knowledge-the-rani-lakshmi | तब रणभूमि थी, आज ज्ञान का मैदान है: यूपी की बेटियों के सपनों को नई रफ्
+      https://www.uptak.in/apna-up/story/how-satisfied-are-the-people-of-uttar-pradesh-with-cm-yogi-the-latest-c-vot | उत्तर प्रदेश में सीएम योगी से कितनी संतुष्ट है जनता? C-वोटर का ताजा सर
+   https://www.uptak.in/news-sitemap.xml items=46 up=2 newest=2026-12-11T14:40:05Z err=None followed=None
+      https://www.uptak.in/opinion/story/then-it-was-a-battlefield-today-it-is-a-field-of-knowledge-the-rani-lakshmi | तब रणभूमि थी, आज ज्ञान का मैदान है: यूपी की बेटियों के सपनों को नई रफ्
+      https://www.uptak.in/apna-up/story/how-satisfied-are-the-people-of-uttar-pradesh-with-cm-yogi-the-latest-c-vot | उत्तर प्रदेश में सीएम योगी से कितनी संतुष्ट है जनता? C-वोटर का ताजा सर
+www.abplive.com                  working=['https://www.abplive.com/google-news-sitemap.xml']
+   https://www.abplive.com/news-sitemap.xml items=0 up=0 newest=None err=None followed=https://www.abplive.com/news-11-12-2026.xml
+   https://www.abplive.com/google-news-sitemap.xml items=500 up=71 newest=2026-12-11T16:18:05Z err=None followed=None
+      https://www.abplive.com/states/up-uk/ashutosh-verma-reaction-on-appointing-puja-shuka-as-samajwadi-party-luckn | यूपी चुनाव: सपा ने पूजा शुक्ला को बनाया प्रभारी, आशुतोष बोले- तपस्या म
+      https://www.abplive.com/states/up-uk/clash-between-lawyers-and-police-in-aligarh-chased-after-within-the-court | अलीगढ़ में पुलिस की दबिश के बाद भड़के वकील, कचहरी में जमकर हुआ बवाल
+      https://www.abplive.com/states/up-uk/pappu-chaat-wala-rahul-gandhi-visit-shopkeeper-rakesh-what-he-said-322607 | राहुल गांधी को चाट खिलाने वाले राकेश ने कहा, 'बहुत अच्छा लगा, फेमस तो 
+hindi.news18.com                 working=['https://hindi.news18.com/allstory-sitemap-data.xml', 'https://hindi.news18.com/commonfeeds/v1/hin/sitemap/google-news/yesterday.xml', 'https://hindi.news18.com/commonfeeds/v1/hin/sitemap/google-news/today.xml']
+   https://hindi.news18.com/allstory-sitemap-data.xml items=1001 up=145 newest=2026-12-11T16:23:51Z err=None followed=None
+      https://hindi.news18.com/news/uttar-pradesh/mathura-rahul-gandhi-vrindavan-visit-banke-bihari-temple-darshan-d | वृंदावन में राहुल गांधी का दिखा भक्तिमय अंदाज... हाथों में बांसुरी, कं
+      https://hindi.news18.com/news/uttar-pradesh/lakhimpur-kheri-uttar-pradesh-pm-surya-ghar-yojana-how-to-apply-so | PM Surya Ghar Yojana : सिर्फ 5000 रुपये में लगेगा सोलर सिस्टम, ऐसे करन
+      https://hindi.news18.com/news/uttar-pradesh/greater-noida-ecotech-3-road-dilapidated-conditions-people-reactio | Greater Noida News : 'कंपनी के अंदर पहुंच रही धूल', ग्रेटर नोएडा के ईक
+   https://hindi.news18.com/commonfeeds/v1/hin/sitemap/google-news/yesterday.xml items=695 up=94 newest=2026-12-10T10:54:17Z err=None followed=None
+      https://hindi.news18.com/elections/uttar-pradesh/up-chunav-2027-live-rahul-gandhi-mathura-visit-update-akhiles | UP Chunav 2027 LIVE: मोदी से ज्यादा विदेश घूमने वाला PM नहीं देखा... इ
+      https://hindi.news18.com/news/uttar-pradesh/agra-foreign-tourist-shared-chep-home-stay-video-for-taj-mahal-vie | जिस काम के लिए हजारों रुपये में लोग बुक करते हैं होटल, वह काम अब 1300 
+      https://hindi.news18.com/news/uttar-pradesh/sambhal-sambhal-news18-program-and-social-media-influencers-ws-l-1 | संभल में विकास की दिशा-दशा बदल गई है, न्यूज-18 के कार्यक्रम में बोले इ
+   https://hindi.news18.com/commonfeeds/v1/hin/sitemap/google-news/today.xml items=811 up=114 newest=2026-12-11T16:23:51Z err=None followed=None
+      https://hindi.news18.com/news/uttar-pradesh/mathura-rahul-gandhi-vrindavan-visit-banke-bihari-temple-darshan-d | वृंदावन में राहुल गांधी का दिखा भक्तिमय अंदाज... हाथों में बांसुरी, कं
+      https://hindi.news18.com/news/uttar-pradesh/lakhimpur-kheri-uttar-pradesh-pm-surya-ghar-yojana-how-to-apply-so | PM Surya Ghar Yojana : सिर्फ 5000 रुपये में लगेगा सोलर सिस्टम, ऐसे करन
+      https://hindi.news18.com/news/uttar-pradesh/greater-noida-ecotech-3-road-dilapidated-conditions-people-reactio | Greater Noida News : 'कंपनी के अंदर पहुंच रही धूल', ग्रेटर नोएडा के ईक
+www.tv9hindi.com                 working=['https://www.tv9hindi.com/news-sitemap.xml', 'https://www.tv9hindi.com/yesterday-news-sitemap.xml']
+   https://www.tv9hindi.com/news-sitemap.xml items=251 up=24 newest=2026-12-11T16:22:54Z err=None followed=None
+      https://www.tv9hindi.com/state/uttar-pradesh/noida-dm-limited-powers-nsa-high-court-police-commissionerate-aut | नोएडा DM के पास देश के बाकी जिलाधिकारियों से कम पावर, यह कैसे हुआ?
+      https://www.tv9hindi.com/state/uttar-pradesh/bageshwar-dham-dhirendra-shastri-statement-katha-namaz-jhansi-sev | ‘भारत में कथा नहीं होगी तो क्या नमाज होगी?’ झांसी में बोले बाबा बागेश्
+      https://www.tv9hindi.com/state/uttar-pradesh/kanpur-advocate-akhilesh-dubey-acquitted-in-2-5-crore-extortion-c | ढाई करोड़ की रंगदारी का आरोप साबित नहीं कर सकी कानपुर पुलिस, अधिवक्ता 
+   https://www.tv9hindi.com/yesterday-news-sitemap.xml items=285 up=23 newest=2026-12-10T18:17:03Z err=None followed=None
+      https://www.tv9hindi.com/india/up-assembly-winter-session-2026-tight-security-lucknow-ats-commandos-deployed-3 | 6 कंपनी PAC, ATS की 3 टीमें तैनात... यूपी विधानसभा का शीतकालीन सत्र कल
+      https://www.tv9hindi.com/state/uttar-pradesh/barabanki-double-death-live-in-partner-dies-woman-hanged-at-polic | Barabanki News: एक दिन पहले प्रेमी की मौत, अगले दिन प्रेमिका ने पुलिस 
+      https://www.tv9hindi.com/state/uttar-pradesh/varanasi-taksal-cinema-hall-construction-site-accident-concrete-m | वाराणसी में कंस्ट्रक्शन साइट पर बड़ा हादसा, इंजीनियर समेत 2 की मौत; पर
+www.jansatta.com                 working=[]
+www.thelallantop.com             working=['https://www.thelallantop.com/sitemaps/news-sitemap.xml']
+   https://www.thelallantop.com/sitemaps/news-sitemap.xml items=103 up=0 newest=2026-12-11T14:50:59Z err=None followed=None
+      https://www.thelallantop.com/sports/post/md-rizwan-international-future-in-doubt-despite-pcb-domestic-clearanc | 4 महीने से फोन जब्त पर कोई आरोप तय नहीं! रिजवान का इंटरनेशनल करियर संक
+      https://www.thelallantop.com/business/post/home-loans-get-costlier-should-you-withdraw-pf-money-to-repay-your- | महंगा हो चुका होम लोन PF के पैसे से चुका दें? एक्सपर्ट की राय जान लीजि
+   https://www.thelallantop.com/news-sitemap.xml items=None up=None newest=None err=not a sitemap: mismatched tag: line 13, column 2 followed=None
+   https://www.thelallantop.com/sitemap-news.xml items=None up=None newest=None err=not a sitemap: mismatched tag: line 13, column 2 followed=None
+   https://www.thelallantop.com/sitemap/news.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+   https://www.thelallantop.com/google-news-sitemap.xml items=None up=None newest=None err=not a sitemap: mismatched tag: line 13, column 2 followed=None
+   https://www.thelallantop.com/hindi/news-sitemap.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+www.etvbharat.com                working=['https://www.etvbharat.com/googlenewssitemap.xml']
+   https://www.etvbharat.com/googlenewssitemap.xml items=500 up=1 newest=2026-12-11T15:27:15Z err=None followed=https://www.etvbharat.com/pa/punjab/googlenewssitemap.xml
+      https://www.etvbharat.com/pa/bharat/retired-high-court-judge-ml-singhal-murdered-in-lucknow-police-arrest-accu | ਸੇਵਾਮੁਕਤ ਹਾਈ ਕੋਰਟ ਜੱਜ ਦਾ ਕਤਲ, ਪੁੱਤਰ ਨੇ ਤੇਜ਼ਧਾਰ ਹਥਿਆਰ ਨਾਲ ਕੀਤਾ ਹਮਲਾ
+   https://www.etvbharat.com/news-sitemap.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+   https://www.etvbharat.com/sitemap-news.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+   https://www.etvbharat.com/sitemap/news.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+   https://www.etvbharat.com/google-news-sitemap.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+   https://www.etvbharat.com/sitemaps/news.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+   https://www.etvbharat.com/hindi/news-sitemap.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+www.indiatv.in                   working=['https://www.indiatv.in/news-sitemap.xml', 'https://www.indiatv.in/news-sitemap-paisa.xml']
+   https://www.indiatv.in/news-sitemap.xml items=231 up=38 newest=2026-12-11T15:53:10Z err=None followed=None
+      https://www.indiatv.in/uttar-pradesh/rahul-gandhi-taste-chaat-at-pappu-chaat-wale-shop-in-mathura-offered-pray | राहुल गांधी ने मथुरा में 'पप्पू चाट वाले' की दुकान पर चखी चाट, फिर बां
+      https://www.indiatv.in/uttar-pradesh/dhirendra-shastri-statement-in-jhansi-says-if-there-is-no-katha-then-what | 'कथा नहीं तो क्या नमाज और चर्च की प्रार्थना होगी, जैसे इनके काका का भा
+      https://www.indiatv.in/uttar-pradesh/up-finance-minister-suresh-kumar-khanna-honoured-with-outstanding-mla-awa | उत्कृष्ट विधायक के रूप में सम्मानित हुए UP के वित्त एवं संसदीय कार्य म
+   https://www.indiatv.in/news-sitemap-paisa.xml items=23 up=0 newest=2026-12-11T12:09:37Z err=None followed=None
+      https://www.indiatv.in/paisa/market/sat-reserves-its-verdict-on-spicejets-appeal-the-airline-had-challenged-th | SAT ने स्पाइसजेट की अपील पर सुरक्षित रखा फैसला, BSE द्वारा ट्रेड सस्पे
+      https://www.indiatv.in/paisa/market/stock-market-closes-with-strong-gains-axis-bank-and-indigo-see-a-massive-s | जोरदार बढ़त लेकर बंद हुआ शेयर बाजार- एक्सिस बैंक, इंडिगो में बंपर तेजी
+ndtv.in                          working=[]
+www.bharatsamachartv.in          working=[]
+www.prabhatkhabar.com            working=['https://www.prabhatkhabar.com/news-sitemap.xml']
+   https://www.prabhatkhabar.com/news-sitemap.xml items=700 up=23 newest=2026-12-11T16:20:00Z err=None followed=None
+      https://www.prabhatkhabar.com/state/uttar-pradesh/gold-and-silver-prices-drop-in-uttar-pradesh-check-today-ibj | यूपी में सोना-चांदी हुआ सस्ता, लेकिन आपके शहर में कितने घटे दाम? लखनऊ 
+      https://www.prabhatkhabar.com/state/uttar-pradesh/up-train-running-status-late-delay-11-december-railway-updat | यूपी से गुजरने वाली कई ट्रेनें घंटों लेट, 4 घंटे तक की देरी से चल रहीं
+      https://www.prabhatkhabar.com/state/uttar-pradesh/up-politics-religious-symbols-take-center-stage-ahead-of-202 | मंदिर-मंदिर, द्वारे-द्वारे... अयोध्या में अखिलेश का 'जय सियाराम', तो म
+www.newstrack.com                working=[]
+www.punjabkesari.in              working=['https://www.punjabkesari.in/newssitemap.xml']
+   https://www.punjabkesari.in/newssitemap.xml items=400 up=1 newest=2026-12-10T09:04:48Z err=None followed=None
+      https://www.punjabkesari.in/national/news/nia-currency-ches-pnb-saharanpur-uttar-pradesh--lucknow-banking-regu | PNB करेंसी चेस्ट में 15.37 करोड़ के नकली नोट मिले, NIA ने पांच आरोपियो
+www.republicbharat.com           working=['https://www.republicbharat.com/sitemap/sitemap-news.xml']
+   https://www.republicbharat.com/sitemap/sitemap-news.xml items=1000 up=159 newest=2026-12-11T16:13:16Z err=None followed=None
+      https://www.republicbharat.com/elections/assembly-elections/uttar-pradesh-election/kiren-rijiju-slams-rahul-ga | वोट चोरी का आरोप भारतीय लोकतंत्र पर बड़ा हमला..., राहुल गांधी के मथुरा
+      https://www.republicbharat.com/elections/assembly-elections/uttar-pradesh-election/congress-rajendra-pal-gauta | जिन्ना जी को नमन वाले बयान पर बवाल के बाद राजेंद्र पाल ने जताया खेद, क
+      https://www.republicbharat.com/elections/assembly-elections/uttar-pradesh-election/bjp-and-asaduddin-owaisi-sl | बहुत खूब, दिल की बात जुबान पर आ गई..., कांग्रेस नेता राजेंद्र पाल के ज
+www.news24online.com             working=['https://www.news24online.com/sitemap-news.xml']
+   https://www.news24online.com/sitemap-news.xml items=110 up=4 newest=2026-12-11T16:13:30Z err=None followed=None
+      https://news24online.com/trending/up-school-holiday-monday-december-14-schools-to-remain-closed-in-lucknow-noi | UP School Holiday, Monday, December 14: Schools to remain closed in Lu
+      https://news24online.com/india/now-fight-is-only-between-bjp-and-congress-rahul-gandhi-sounds-poll-bugle-in-up | Now, fight is only between BJP and Congress’: Rahul Gandhi sounds poll
+      https://news24online.com/india/uttar-pradesh-elections-jinnah-ji-ko-naman-up-congress-chief-rajendra-pal-gauta | ‘Jinnah ji ko naman’: UP Congress chief at Mathura rally with Rahul Ga
+   https://www.news24online.com/sitemap/news.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+   https://www.news24online.com/sitemaps/news.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+   https://www.news24online.com/hindi/news-sitemap.xml items=None up=None newest=None err=received an HTML page, not a sitemap followed=None
+www.oneindia.com                 working=['https://www.oneindia.com/sitemap_news.xml']
+   https://www.oneindia.com/sitemap_news.xml items=96 up=1 newest=2026-12-11T16:16:44Z err=None followed=None
+      https://www.oneindia.com/lucknow/up-cm-yogi-announces-10-000-for-women-interest-free-loans-up-to-10-lakh-under | UP CM Yogi Announces ₹10,000 For Women, Interest-Free Loans Up To ₹10 
+
+# gist check
+{"title": "चुनाव से पहले भाजपा का बड़ा दांव, यूपी की नई कोर कमेटी में कई चौंकाने वाले नाम!", "publisher": "Navbharat Live", "resolved": "https://navbharatlive.com/uttar-pradesh/lucknow/bjp-core-committee-mission-2027-organizational-political-preparations-npp09", "gist": "यूपी में मिशन 2027 की तैयारी
+{"title": "हरीश द्विवेदी को यूपी भाजपा कोर कमेटी में जगह: बस्ती के पूर्व सांसद को राष्ट्रीय महामंत्री के पद पर दिखाया ...", "publisher": "Dainik Bhaskar", "resolved": "https://www.bhaskar.com/local/uttar-pradesh/basti/news/basti-harish-dwivedi-up-bjp-core-committee-list-national-general-secretary-13
+{"title": "यूपी चुनाव: सपा ने पूजा शुक्ला को बनाया प्रभारी, आशुतोष बोले- तपस्या में कमी रह गई", "publisher": "ABP News", "resolved": "https://www.abplive.com/states/up-uk/ashutosh-verma-reaction-on-appointing-puja-shuka-as-samajwadi-party-lucknow-north-incharge-for-up-election-3226068", "gist": "यूप
+{"title": "सपा ने जारी की SSR PDA विधानसभा प्रभारियों की लिस्ट, सूची में 21 नाम शामिल; जानें किसे बनाया कहां का प्रभार", "publisher": "India TV Hindi", "resolved": "https://www.indiatv.in/uttar-pradesh/samajwadi-party-releases-ssr-pda-assembly-constituency-incharge-list-up-election-2027-2026-12-11-1
+{"title": "UP के विधानसभा चुनाव 2027 के लिए BJP की कोर कमेटी गठित, 21 सदस्यों में सीएम योगी आदित्यनाथ और दोनों डिप्टी सीएम - bjp formed 21 members core committee for up election 2027 cm and both dy cm included", "publisher": "Jagran", "resolved": "https://www.jagran.com/uttar-pradesh/lucknow-city-bj
+{"title": "BJP's CM-Kamal scheme a 'debt trap' for UP women: Akhilesh Yadav", "publisher": "The New Indian Express", "resolved": "https://www.newindianexpress.com/states/uttar-pradesh/2026/Dec/11/bjps-cm-kamal-scheme-a-debt-trap-for-up-women-akhilesh-yadav", "gist": null}
+{"stats": {"resolved": 0, "gists": 0, "robots_blocked": 0, "errors": 0, "google_blocked": false}, "google_blocked": false}
